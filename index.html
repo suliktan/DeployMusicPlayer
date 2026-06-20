@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой Плейлист</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style>
+        /* Красивый темный градиент для музыкального настроения */
+        
+        body {
+            background: linear-gradient(135deg, #0f172a 0%, #020617 100%);
+        }
+    </style>
+</head>
+
+<body class="text-slate-200 font-sans min-h-screen py-10 px-4 flex flex-col justify-between">
+
+    <div class="max-w-xl w-full mx-auto flex-1 flex flex-col justify-center">
+        <header class="text-center mb-10">
+            <h1 class="text-3xl font-black text-transparent bg-clip-text bg-gradient-to-r from-violet-400 to-fuchsia-400 mb-2 tracking-wider">
+                Альбом Учебного Года :)
+            </h1>
+            <p class="text-slate-400 text-sm">К моему великому сожалению, выход альбома неполный, большинства песен либо брошены с обречённостью, либо не доработаны. Но я представляю свои лучшие из лучших. Ну и конечно же песни моего коллеги, который до конца идёт к своей мечте и верит
+                в неё. Мы давно хотели спеть вместе и вот прошу :_)</p>
+        </header>
+
+        <main class="space-y-6">
+
+            <div class="bg-slate-900/60 backdrop-blur-md p-4 rounded-2xl border border-slate-800/80 shadow-xl flex flex-col sm:flex-row items-center gap-4">
+                <img src="images/Одиннадцать историй.JPG" alt="Обложка" class="w-20 h-20 rounded-xl object-cover shadow-md">
+                <div class="flex-1 w-full">
+                    <h3 class="font-bold text-white text-lg">Одиннадцать историй</h3>
+                    <p class="text-xs text-slate-400 mb-3">Просто МаксиМ & Дуэлянт</p>
+                    <audio src="music/Одиннадцать историй.mp3" controls class="w-full h-8 accent-violet-500"></audio>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/60 backdrop-blur-md p-4 rounded-2xl border border-slate-800/80 shadow-xl flex flex-col sm:flex-row items-center gap-4">
+                <img src="images/Одинокий пельмень.png" alt="Обложка" class="w-20 h-20 rounded-xl object-cover shadow-md">
+                <div class="flex-1 w-full">
+                    <h3 class="font-bold text-white text-lg">Одинокий пельмень</h3>
+                    <p class="text-xs text-slate-400 mb-3">Дуэлянт</p>
+                    <audio src="music/Одинокий пельмень.mp3" controls class="w-full h-8 accent-violet-500"></audio>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/60 backdrop-blur-md p-4 rounded-2xl border border-slate-800/80 shadow-xl flex flex-col sm:flex-row items-center gap-4">
+                <img src="images/Прощай.png" alt="Обложка" class="w-20 h-20 rounded-xl object-cover shadow-md">
+                <div class="flex-1 w-full">
+                    <h3 class="font-bold text-white text-lg">Прощай (instrumental slowed remix)</h3>
+                    <p class="text-xs text-slate-400 mb-3">Просто МаксиМ</p>
+                    <audio src="music/Прощай (instrumental slowed remix).mp3" controls class="w-full h-8 accent-violet-500"></audio>
+                </div>
+            </div>
+
+            <div class="bg-slate-900/60 backdrop-blur-md p-4 rounded-2xl border border-slate-800/80 shadow-xl flex flex-col sm:flex-row items-center gap-4">
+                <img src="images/Прощай вода.png" alt="Обложка" class="w-20 h-20 rounded-xl object-cover shadow-md">
+                <div class="flex-1 w-full">
+                    <h3 class="font-bold text-white text-lg">Прощай, вода</h3>
+                    <p class="text-xs text-slate-400 mb-3">Дуэлянт</p>
+                    <audio src="music/Прощай, вода.mp3" controls class="w-full h-8 accent-violet-500"></audio>
+                </div>
+            </div>
+
+        </main>
+    </div>
+
+    <footer class="w-full text-center py-6 border-t border-slate-900 mt-10">
+        <p class="text-xs text-slate-600 tracking-wide">
+            &copy; 2026 Музыкальный Плеер. Все права защищены.
+        </p>
+    </footer>
+
+</body>
+
+</html>
